@@ -2,7 +2,7 @@ const addTaskBtn = document.getElementById("addTaskBtn");
 const taskInput = document.getElementById("taskInput");
 const taskList = document.getElementById("taskList");
 
-const API_URL = "https://task-manager-backend-5naq.onrender.com";
+const API_URL = "https://task-manager-backend-5naq.onrender.com/tasks";
 
 async function fetchTasks() {
 
